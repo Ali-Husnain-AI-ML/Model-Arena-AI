@@ -1,0 +1,10 @@
+langgraph
+langchain-ollama
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+joblib
+python-dotenv
+pytest

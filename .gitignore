@@ -1,0 +1,74 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Frontend
+node_modules/
+dist/
+frontend/dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and user data
+*.db
+*.sqlite*
+datasets/
+data/
+uploads/
+artifacts/
+reports/
+outputs/
+
+# Model weights and checkpoints
+models/
+model/
+checkpoints/
+weights/
+ollama/
+.Ollama/
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.safetensors
+*.bin
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.tflite
+
+# Logs and backups
+*.log
+*.backup
+*.bak
+
+# Local backups and generated files
+/Model-Arena-React-Upgrade/
+/dashboard-backup-*/
+/database/
+/logs/
+/report/
+/screenshots/
+/gitignore
+
+# Dataset and model files
+*.csv
+*.parquet
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.safetensors
+*.joblib
+*.pkl
+*.pickle
+
+# TypeScript generated files
+*.tsbuildinfo
